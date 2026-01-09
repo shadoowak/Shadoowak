@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting</title>
+
+  <!-- Safe delay redirect -->
+  <meta http-equiv="refresh" content="3;url=https://t.me/loudashes">
+
+  <script>
+    setTimeout(function(){
+      window.location.href = "https://t.me/loudashess";
+    }, 3000);
+  </script>
+</head>
+<body>
+  <p>Redirecting…</p>
+</body>
+</html>
